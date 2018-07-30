@@ -2,7 +2,10 @@
   - TBD
 
 # windows
-   - TBD
+
+   - It currently appears as if RTags' support for Windows was broken;
+     - https://github.com/Andersbakken/rtags/issues/770
+     - https://github.com/Andersbakken/rtags/issues/1202
 
 # macOS
 
