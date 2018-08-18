@@ -15,6 +15,8 @@ Sublime itself has a popup showing definition locations. That one however is mos
 
 - Project specific
 
+**Sublime Text** -> **Project** -> **Edit Project**
+
 ```
 {
   [...]
@@ -28,6 +30,8 @@ Sublime itself has a popup showing definition locations. That one however is mos
 ```
 
 - Globally
+
+**Sublime Text** -> **Preferences** -> **Settings**
 
 ```
 {
