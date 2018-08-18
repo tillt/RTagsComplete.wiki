@@ -7,9 +7,9 @@ Sublime itself has a popup showing definition locations. That one however is mos
 ```
 // These settings override both User and Default settings for the C++ syntax
 {
-   [...]
-    "show_definitions": false,
-   [...]
+  [...]
+  "show_definitions": false,
+  [...]
 }
 ```
 
@@ -35,8 +35,8 @@ Sublime itself has a popup showing definition locations. That one however is mos
 
 ```
 {
-   [...]
-    "show_definitions": false,
-   [...]
+  [...]
+  "show_definitions": false,
+  [...]
 }
 ```
