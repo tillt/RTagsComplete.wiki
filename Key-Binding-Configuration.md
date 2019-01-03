@@ -1,4 +1,4 @@
-Customize settings via *Preferences* > *Package Settings* > *RTagsComplete* > *Settings* > *User*
+Customize your own key bindings via *Preferences* > *Package Settings* > *RTagsComplete* > *Key Bindings* > *User*
 
 #### Default
 
