@@ -1,4 +1,6 @@
-### Default
+Customize settings via *Preferences* > *Package Settings* > *RTagsComplete* > *Settings* > *User*
+
+#### Default
 
 ```python
 [
