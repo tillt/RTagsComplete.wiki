@@ -1,8 +1,3 @@
-# macOS via homebrew
-
-```bash
-```
-
 # linux
   - [Installing RTags](https://github.com/Andersbakken/rtags#installing-rtags)
 
