@@ -4,8 +4,8 @@
 # windows
 
    - It currently appears as if RTags' support for Windows was broken;
-     - https://github.com/Andersbakken/rtags/issues/770
-     - https://github.com/Andersbakken/rtags/issues/1202
+     - [Exhibit A](https://github.com/Andersbakken/rtags/issues/770)
+     - [Exhibit B](https://github.com/Andersbakken/rtags/issues/1202)
 
 # macOS
 
