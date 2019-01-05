@@ -4,7 +4,7 @@
 
   ```bash
   $ make clean
-  $ bear make -j6
+  $ bear make
   ```
 
 ## via cmake
