@@ -1,14 +1,21 @@
 # macOS via homebrew
 
 ```bash
-brew install rtags
 ```
 
-# Linux
+# linux
+  - [Installing RTags](https://github.com/Andersbakken/rtags#installing-rtags)
 
-[Installing RTags](https://github.com/Andersbakken/rtags#installing-rtags)
+# windows
 
-# Windows
+   - It currently appears as if RTags' support for Windows was broken;
+     - https://github.com/Andersbakken/rtags/issues/770
+     - https://github.com/Andersbakken/rtags/issues/1202
 
-currently broken - https://github.com/Andersbakken/rtags/issues/770
+# macOS
 
+- via homebrew
+  
+  ```bash
+  $ brew install rtags
+  ```
