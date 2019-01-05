@@ -9,7 +9,8 @@ Make sure the source file is indexed and the location in question is being compi
 
 ## Failed to connect to RTags server
 
-[Make sure rdm is active](https://github.com/tillt/RTagsComplete/wiki/Make-sure-rdm-is-active).
+- [Install RTags](https://github.com/tillt/RTagsComplete/wiki/Install-RTags).
+- [Make sure rdm is active](https://github.com/tillt/RTagsComplete/wiki/Make-sure-rdm-is-active).
 
 ## RTags command failed with status 1
 
