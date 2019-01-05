@@ -18,14 +18,14 @@ Commonly happens when reaching parts of a source-file that is not part of the co
 
 # Troubleshooting
 
-## Enable verbose logging
+## Enable verbose logging within Sublime's console
 
 ```
   // Enable enhanced, rather verbose logging for troubleshooting.
   "verbose_log": true,
 ```
 
-## Check the rdm log-output
+## Check the rdm log-output in a shell
 
 ```bash
 tail -f /usr/local/var/log/rtags.log
