@@ -31,8 +31,12 @@ Customize settings via *Preferences* > *Package Settings* > *RTagsComplete* > *S
   # Auto-completion triggers internal to RTagsComplete.
   "triggers" : [ ".", "->", "::", " ", "  ", "(", "[" ],
 
-  # Enable displaying fixits, warnings and errors.
-  "fixits": true,
+  # Enable code validation.
+  "validation": true,
+
+  # Selectively enable displaying validation fixits, warnings, errors
+  # and notes. Depends on enabled 'validation'.
+  "validation_display_types": ["error", "warning", "fixit", "note"],
 
   # Enable hover symbol info - needs at least RTags V2.5.
   "hover": true,
