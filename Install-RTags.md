@@ -1,5 +1,5 @@
 # linux
-  - [Installing RTags](https://github.com/Andersbakken/rtags#installing-rtags)
+  - [Installing RTags](https://github.com/Andersbakken/rtags/wiki/Installing-RTags)
 
 # windows
 
