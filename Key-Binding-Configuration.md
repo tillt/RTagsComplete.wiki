@@ -32,6 +32,9 @@ Customize your own key bindings via *Preferences* > *Package Settings* > *RTagsC
   {"keys": ["ctrl+shift+e"], "command": "rtags_show_fixits" },
 
   # Find unused / dead functions - needs RTags version 2.19 or higher.
-  {"keys": ["alt+super+shift+d"], "command": "rtags_file", "args": {"switches": ["--absolute-path", "--find-dead-functions"]} }
+  {"keys": ["alt+super+shift+d"], "command": "rtags_file", "args": {"switches": ["--absolute-path", "--find-dead-functions"]} },
+
+  # Auto expand.
+  {"keys": ["ctrl+shift+a"], "command": "rtags_auto_expand" }
 ]
 ```
